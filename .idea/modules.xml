@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/Decoraters.iml" filepath="$PROJECT_DIR$/.idea/Decoraters.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/PyCharmMiscProject.iml" filepath="$PROJECT_DIR$/.idea/PyCharmMiscProject.iml" />
+>>>>>>> c9975b0d64ec12e0648bd110f9dacf79a737226a
     </modules>
   </component>
 </project>
